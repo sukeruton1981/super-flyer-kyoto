@@ -1,5 +1,5 @@
 {
-  "generated_at_jst": "2026-12-14T22:03:46+09:00",
+  "generated_at_jst": "2026-12-16T03:43:45+09:00",
   "stage": "FULLTEXT_LAYOUT_REVIEW_ONLY",
   "verified_products": 0,
   "published_offers": 0,
@@ -10,7 +10,7 @@
       "status": "error",
       "product_prices_verified": 0,
       "offer_import_allowed": false,
-      "error": "URLError: <urlopen error [Errno 110] Connection timed out>"
+      "error": "HTTPError: HTTP Error 404: Not Found"
     },
     {
       "shop": "スーパーマツモト 桂川店",
@@ -18,7 +18,7 @@
       "status": "error",
       "product_prices_verified": 0,
       "offer_import_allowed": false,
-      "error": "URLError: <urlopen error [Errno 110] Connection timed out>"
+      "error": "HTTPError: HTTP Error 404: Not Found"
     }
   ]
 }

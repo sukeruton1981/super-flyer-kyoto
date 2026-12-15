@@ -1,11 +1,12 @@
 {
-  "last_checked_at_jst": "2026-12-14T21:52:32+09:00",
+  "last_checked_at_jst": "2026-12-16T03:43:39+09:00",
   "checks": [
     {
       "shop": "スーパーマツモト 桂川店",
       "url": "https://chirashi-guide.com/%E4%BA%AC%E9%83%BD%E5%BA%9C/%E4%BA%AC%E9%83%BD%E5%B8%82%E5%8D%97%E5%8C%BA/197001/",
-      "status": "error",
-      "detail": "URLError: <urlopen error [Errno 110] Connection timed out>"
+      "status": "ok",
+      "found_links": 13,
+      "new_links": 2
     }
   ],
   "flyers": [
@@ -445,6 +446,18 @@
       "shop": "スーパーマツモト 桂川店",
       "url": "https://chirashi-guide.com/chirashi-file/2026/12/651/651-9945502_1012491_0.jpg",
       "first_seen_at_jst": "2026-12-13T21:02:23+09:00",
+      "status": "unverified"
+    },
+    {
+      "shop": "スーパーマツモト 桂川店",
+      "url": "https://chirashi-guide.com/chirashi-file/2026/12/651/651-9945727_1119253_0.jpg",
+      "first_seen_at_jst": "2026-12-16T03:43:39+09:00",
+      "status": "unverified"
+    },
+    {
+      "shop": "スーパーマツモト 桂川店",
+      "url": "https://chirashi-guide.com/chirashi-file/2026/12/651/651-9945728_1224845_0.jpg",
+      "first_seen_at_jst": "2026-12-16T03:43:39+09:00",
       "status": "unverified"
     }
   ],
