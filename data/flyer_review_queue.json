@@ -1,6 +1,6 @@
 {
-  "generated_at_jst": "2026-12-19T13:13:50+09:00",
-  "image_links": 81,
+  "generated_at_jst": "2026-12-20T12:57:03+09:00",
+  "image_links": 83,
   "confirmed_flyer_dates": 2,
   "ready_for_automatic_product_price_import": 0,
   "note": "Flyer-level dates do not prove individual product validity; no OCR or prices imported.",
@@ -633,6 +633,22 @@
       "shop": "スーパーマツモト 桂川店",
       "url": "https://chirashi-guide.com/chirashi-file/2026/12/651/651-9988897_1156238_0.jpg",
       "first_seen_at_jst": "2026-12-19T13:13:48+09:00",
+      "flyer_date_status": "unverified",
+      "offer_import_allowed": false,
+      "review_priority": "needs_date_review"
+    },
+    {
+      "shop": "スーパーマツモト 桂川店",
+      "url": "https://chirashi-guide.com/chirashi-file/2026/12/651/651-9993956_1087876_0.jpg",
+      "first_seen_at_jst": "2026-12-20T12:57:01+09:00",
+      "flyer_date_status": "unverified",
+      "offer_import_allowed": false,
+      "review_priority": "needs_date_review"
+    },
+    {
+      "shop": "スーパーマツモト 桂川店",
+      "url": "https://chirashi-guide.com/chirashi-file/2026/12/651/651-9993957_903826_0.jpg",
+      "first_seen_at_jst": "2026-12-20T12:57:01+09:00",
       "flyer_date_status": "unverified",
       "offer_import_allowed": false,
       "review_priority": "needs_date_review"

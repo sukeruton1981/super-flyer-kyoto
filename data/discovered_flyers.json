@@ -1,5 +1,5 @@
 {
-  "last_checked_at_jst": "2026-12-19T13:13:48+09:00",
+  "last_checked_at_jst": "2026-12-20T12:57:01+09:00",
   "checks": [
     {
       "shop": "スーパーマツモト 桂川店",
@@ -494,6 +494,18 @@
       "shop": "スーパーマツモト 桂川店",
       "url": "https://chirashi-guide.com/chirashi-file/2026/12/651/651-9988897_1156238_0.jpg",
       "first_seen_at_jst": "2026-12-19T13:13:48+09:00",
+      "status": "unverified"
+    },
+    {
+      "shop": "スーパーマツモト 桂川店",
+      "url": "https://chirashi-guide.com/chirashi-file/2026/12/651/651-9993956_1087876_0.jpg",
+      "first_seen_at_jst": "2026-12-20T12:57:01+09:00",
+      "status": "unverified"
+    },
+    {
+      "shop": "スーパーマツモト 桂川店",
+      "url": "https://chirashi-guide.com/chirashi-file/2026/12/651/651-9993957_903826_0.jpg",
+      "first_seen_at_jst": "2026-12-20T12:57:01+09:00",
       "status": "unverified"
     }
   ],
